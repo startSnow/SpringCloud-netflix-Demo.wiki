@@ -1,0 +1,3 @@
+在某些情况下，Eureka优先发布服务的IP地址而不是主机名。将eureka.instance.preferIpAddress设置为true，并且当应用程序向eureka注册时，它将使用其IP地址而不是其主机名。
+
+如果主机名不能由java，然后IP地址发送到Eureka。唯一的设置主机名的方法是使用eureka.instance.hostname您可以在运行时使用环境变量设置主机名，例如eureka.instance.hostname=${HOST_NAME}.
