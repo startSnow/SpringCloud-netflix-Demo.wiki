@@ -1,3 +1,3 @@
 netflix
 
-[前端控件_bootstrap table 父子](http://gitlab.taiji.com.cn/IRI/tdf/TDF-sample/wikis/前端控件_bootstrap table 父子 )
+[Eureka-Client注册一个实例为什么这么慢](https://github.com/startSnow/SpringCloud-netflix-Demo/wiki/Eureka-Client注册一个实例为什么这么慢)
