@@ -26,4 +26,4 @@ Eureka Server
 
 - [集群 高可用](https://github.com/startSnow/SpringCloud-netflix-Demo/wiki/%E9%9B%86%E7%BE%A4-%E9%AB%98%E5%8F%AF%E7%94%A8) 
 
-- [高可用性，区域和地区](https://github.com/startSnow/SpringCloud-netflix-Demo/wiki/%E9%AB%98%E5%8F%AF%E7%94%A8%E6%80%A7%EF%BC%8C%E5%8C%BA%E5%9F%9F%E5%92%8C%E5%9C%B0%E5%8C%BA) 
+- [高可用性，区域和地区](https://github.com/startSnow/SpringCloud-netflix-Demo/wiki/%E9%AB%98%E5%8F%AF%E7%94%A8%E6%80%A7%EF%BC%8C%E5%8C%BA%E5%9F%9F%E5%92%8C%E5%9C%B0%E5%8C%BA) 
