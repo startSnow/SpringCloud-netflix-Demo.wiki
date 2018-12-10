@@ -1,3 +1,4 @@
+~~~
 背景：防止恶意多次访问接口，实现限流。
             使用jar包：spring-cloud-zuul-ratelimit   版本：1.5.0.RELEASE
             此jar包引用后，可以直接在配置上实现基于redis存储，控制粒度达到具体接口级别，不用添加任何代码
@@ -23,3 +24,4 @@
 来源：CSDN 
 原文：https://blog.csdn.net/a496418462/article/details/81386444 
 版权声明：本文为博主原创文章，转载请附上博文链接！
+~~~
